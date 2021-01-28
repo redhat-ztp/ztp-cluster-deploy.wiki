@@ -11,21 +11,22 @@ The following document wants to summarize the different events and the tags used
 # Control plane cluster creation  
 The following steps create a control plane using Assisted Installer, and using libvirt vms as hosts.  
 
+## Create cluster in assisted installer  
 * **Playbook:** ai-deploy-cluster-remoteworker  
 * **Tag:** create-cluster  
 * **Actions:** adds the cluster entry into assisted installer, with the specific network configuration  
 
-
+## Provision virtual machines and enroll into the cluster  
 * **Playbook:** ai-deploy-cluster-remoteworker  
 * **Tag:** enroll-hosts  
 * **Actions:** provision 3 vms to act as masters and enrolls them into assisted installer service  
 
-
+## Start OpenShift installation  
 * **Playbook:** ai-deploy-cluster-remoteworker  
 * **Tag:** deploy-cluster  
 * **Actions:** perform the OpenShift installation of the control plane  
 
-
+## Expose ports to the outer world  
 [Optional]  
 * **Playbook:** ai-deploy-cluster-remoteworker  
 * **Tag:** expose-endpoints  

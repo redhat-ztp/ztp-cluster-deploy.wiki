@@ -7,10 +7,10 @@ Each worker node should have its own network folder, and it can contain the need
 
 `/opt/network-config`  
 `└── etc`  
-`    ├── hostname`  
-`    └── NetworkManager`  
-`        └── system-connections`  
-`        └── eno1.nmconnection`  
+`··├── hostname`  
+`··└── NetworkManager`  
+`····└── system-connections`  
+`····└── eno1.nmconnection`  
 
 The content of the files need to match your environment, but you can see a sample:  
 

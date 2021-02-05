@@ -1,0 +1,2 @@
+There is the possibility of specifying the inventory in a YAML format, and host it inside some git repository to consume from there.  
+Please refer to [https://github.com/redhat-ztp/ztp-dynamic-inventory/blob/main/README.md](https://github.com/redhat-ztp/ztp-dynamic-inventory/blob/main/README.md) for instructions on how to use it.

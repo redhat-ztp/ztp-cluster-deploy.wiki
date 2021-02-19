@@ -7,5 +7,8 @@ This wiki will document the usage and workflow to use the ztp-cluster-deplpy pla
 [https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Workflow](https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Workflow)  
 [https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Network-configuration](https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Network-configuration)  
 [https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Static-network-configuration](https://github.com/redhat-ztp/ztp-cluster-deploy/wiki/Static-network-configuration)
+[https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-remoteworker/README.md](https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-remoteworker/README.md)
 
 ## Single node OpenShift
+
+[https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-singlenode/README.md](https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-singlenode/README.md)

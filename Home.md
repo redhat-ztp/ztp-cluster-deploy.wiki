@@ -12,3 +12,9 @@ This wiki will document the usage and workflow to use the ztp-cluster-deplpy pla
 ## Single node OpenShift
 
 [https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-singlenode/README.md](https://github.com/redhat-ztp/ztp-cluster-deploy/blob/master/ai-deploy-cluster-singlenode/README.md)
+
+## Stable branches
+
+Please use the stable branches to get a deployment pinned to that OpenShift version:
+
+[https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7](stable/4.7)

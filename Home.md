@@ -19,5 +19,5 @@ Please use the stable branches to get a deployment pinned to that OpenShift vers
 
 ### 4.7 
 
-[Remote workers](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-remoteworker) 
-[Single node](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-singlenode) 
+[Remote workers](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-remoteworker)  
+[Single node](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-singlenode)  

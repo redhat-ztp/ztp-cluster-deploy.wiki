@@ -17,5 +17,7 @@ This wiki will document the usage and workflow to use the ztp-cluster-deplpy pla
 
 Please use the stable branches to get a deployment pinned to that OpenShift version:
 
-[Remote workers - stable/4.7](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-remoteworker)
-[Single node - stable/4.7](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-singlenode)
+### 4.7 
+
+[Remote workers](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-remoteworker) 
+[Single node](https://github.com/redhat-ztp/ztp-cluster-deploy/tree/stable/4.7/ai-deploy-cluster-singlenode) 
